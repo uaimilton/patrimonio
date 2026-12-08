@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://patrimonio.137-131-54-202.sslip.io/$1"
+    }
+  ]
+}
